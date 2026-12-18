@@ -1,0 +1,1 @@
+function e(e,t,n,r,i,a){i<0||i>=1||(e.save(),e.strokeStyle=a,e.globalAlpha*=1-i,e.beginPath(),e.arc(t,n,r*(1+i*3),0,Math.PI*2),e.stroke(),e.restore())}function t(e,t,n){e.save();for(let r=1;r<=8;r++){let[i,a]=n(r*.009);e.globalAlpha=(9-r)/14,e.beginPath(),e.arc(i,a,t*(1-r/10),0,Math.PI*2),e.fill()}e.restore()}export{t as n,e as t};
