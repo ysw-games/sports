@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "스포츠",
+  "short_name": "스포츠",
+  "description": "배구, 세팍타크로, 컬링, 야구, 축구의 감독이 됩니다. 선발과 전술을 고르고, 작전 타임과 결정적 순간에 경기를 움직입니다. 설치 없이 브라우저에서 바로 됩니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#22282b",
+  "theme_color": "#22282b",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

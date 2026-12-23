@@ -1,0 +1,1 @@
+var e=(e,t,n)=>e<t?t:e>n?n:e,t=(e,t,n)=>e+(t-e)*n,n=(t,n,r)=>r<=n?+(t>=r):e((t-n)/(r-n),0,1);export{t as n,n as r,e as t};
